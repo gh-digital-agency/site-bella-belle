@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bella Belle Coiffure — Salon de Coiffure & Beauté à Angré, Abidjan</title>
+    <meta name="description" content="Salon de coiffure et de beauté à Abidjan Angré en face du stade. Spécialiste des locks, tresses, colorations et soins capillaires." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#FDFBF7',
+              creamDark: '#F4EFE6',
+              gold: '#C5A880',
+              goldHover: '#B3966D',
+              roseSoft: '#F8EBEB',
+              roseAccent: '#D48385',
+              softDark: '#2A2624',
+            },
+            fontFamily: {
+              playfair: ['Playfair Display', 'serif'],
+              inter: ['Inter', sans-serif],
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #FDFBF7;
+        color: #2A2624;
+      }
+      h1, h2, h3, h4, h5, h6, .font-playfair {
+        font-family: 'Playfair Display', serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#FDFBF7] text-[#2A2624] antialiased selection:bg-[#D48385] selection:text-white">
+
+    <!-- 1. Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#F4EFE6] transition-all duration-300" id="navbar">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 group">
+          <span class="font-playfair text-2xl sm:text-3xl font-bold tracking-tight text-[#2A2624] group-hover:text-[#D48385] transition-colors">
+            Bella Belle <span class="text-[#D48385] italic font-normal">Coiffure</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+          <a href="#home" class="text-[#2A2624] hover:text-[#D48385] transition-colors">Accueil</a>
+          <a href="#about" class="text-[#2A2624] hover:text-[#D48385] transition-colors">À propos</a>
+          <a href="#services" class="text-[#2A2624] hover:text-[#D48385] transition-colors">Services</a>
+          <a href="#gallery" class="text-[#2A2624] hover:text-[#D48385] transition-colors">Galerie</a>
+          <a href="#reviews" class="text-[#2A2624] hover:text-[#D48385] transition-colors">Avis</a>
+          <a href="#contact" class="text-[#2A2624] hover:text-[#D48385] transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="#contact" class="bg-[#D48385] hover:bg-[#c27274] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
+            Réserver
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-[#2A2624] hover:bg-[#F4EFE6] transition-colors" aria-label="Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-[#FDFBF7] border-b border-[#F4EFE6] px-6 py-6 shadow-lg flex flex-col gap-4">
+        <a href="#home" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">Accueil</a>
+        <a href="#about" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">À propos</a>
+        <a href="#services" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">Services</a>
+        <a href="#gallery" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">Galerie</a>
+        <a href="#reviews" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">Avis</a>
+        <a href="#contact" class="mobile-link text-lg font-medium py-2 border-b border-[#F4EFE6]/50">Contact</a>
+        <a href="#contact" class="mobile-link mt-2 w-full text-center bg-[#D48385] text-white py-3 rounded-full font-medium shadow">
+          Réserver
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- 2. Hero Section -->
+      <section id="home" class="relative min-h-[90vh] pt-28 lg:pt-36 pb-16 flex items-center overflow-hidden bg-gradient-to-b from-[#F4EFE6]/60 to-[#FDFBF7]">
+        <!-- Background Decorative Elements -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#E8C7C8]/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-96 h-96 rounded-full bg-[#C5A880]/15 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            
+            <!-- Hero Text Content -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+              <div class="inline-flex items-center gap-2 bg-[#F4EFE6] px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880] border border-[#C5A880]/30">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                <span>Salon de coiffure & beauté d'excellence à Abidjan</span>
+              </div>
+
+              <h1 class="font-playfair text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#2A2624] leading-[1.15]">
+                L'art des locks et de la coiffure à <span class="text-[#D48385] italic">Angré</span>
+              </h1>
+
+              <p class="text-base sm:text-lg text-[#2A2624]/80 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                Locks de tous genres, tresses raffinées, colorations éclatantes et soins attentifs pour sublimer votre chevelure. Venez vivre une expérience de beauté unique.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                <a href="#services" class="w-full sm:w-auto bg-[#2A2624] hover:bg-[#3D3734] text-white px-8 py-3.5 rounded-full font-medium text-sm transition-all shadow-md hover:shadow-lg text-center">
+                  Découvrir nos services
+                </a>
+                <a href="https://wa.me/2250576220000" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-[#25D366] hover:bg-[#20ba5a] text-white px-8 py-3.5 rounded-full font-medium text-sm transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  Réserver sur WhatsApp
+                </a>
+              </div>
+
+              <!-- Quick Stats -->
+              <div class="grid grid-cols-3 gap-6 pt-8 border-t border-[#F4EFE6] max-w-lg mx-auto lg:mx-0">
+                <div>
+                  <p class="font-playfair text-2xl sm:text-3xl font-bold text-[#2A2624]">100%</p>
+                  <p class="text-xs text-[#2A2624]/60 uppercase tracking-wider mt-1">Satisfaction</p>
+                </div>
+                <div>
+                  <p class="font-playfair text-2xl sm:text-3xl font-bold text-[#2A2624]">Pro</p>
+                  <p class="text-xs text-[#2A2624]/60 uppercase tracking-wider mt-1">Coiffeuses</p>
+                </div>
+                <div>
+                  <p class="font-playfair text-2xl sm:text-3xl font-bold text-[#2A2624]">Angré</p>
+                  <p class="text-xs text-[#2A2624]/60 uppercase tracking-wider mt-1">En face du stade</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Image Showcase -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative mx-auto max-w-md lg:max-w-none">
+                <!-- Decorative Frame -->
+                <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-[#C5A880]/30 to-[#E8C7C8]/40 blur-lg -z-10"></div>
+                
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5] relative bg-[#F4EFE6]">
+                  <img 
+                    src="bellabelle/femme.jpg" 
+                    alt="Salon Bella Belle Coiffure Abidjan" 
+                    class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                  />
+                  <!-- Floating Badge -->
+                  <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-white/55 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-[#E8C7C8] flex items-center justify-center text-[#D48385] shrink-0">
+                      <i data-lucide="award" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs text-[#2A2624]/60 font-medium">Adresse privilégiée</p>
+                      <p class="text-sm font-bold text-[#2A2624] font-playfair">En face du stade d'Angré</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. About Section -->
+      <section id="about" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- About Images Grid -->
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+              <div class="space-y-4">
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-[4/5] bg-[#F4EFE6]">
+                  <img 
+                    src="bellabelle/femme.jpg" 
+                    alt="Coiffure et beauté" 
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-square bg-[#F4EFE6]">
+                  <img 
+                    src="bellabelle/femme1.jpg" 
+                    alt="Locks et tresses" 
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <div class="space-y-4 pt-8">
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-square bg-[#F4EFE6]">
+                  <img 
+                    src="bellabelle/femme2.jpg" 
+                    alt="Salon ambiance" 
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-[4/5] bg-[#F4EFE6]">
+                  <img 
+                    src="bellabelle/femme3.jpg" 
+                    alt="Soins capillaires" 
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- About Text Content -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 bg-[#F4EFE6] px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880]">
+                <span>À propos de nous</span>
+              </div>
+
+              <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-[#2A2624] tracking-tight">
+                L'adresse incontournable de la beauté à Angré
+              </h2>
+
+              <p class="text-base sm:text-lg text-[#2A2624]/80 font-light leading-relaxed">
+                Situé à Angré, en face du stade d'Angré, <strong class="font-medium text-[#2A2624]">Bella Belle Coiffure</strong> est l'adresse incontournable pour prendre soin de votre chevelure avec passion et élégance.
+              </p>
+
+              <p class="text-base text-[#2A2624]/70 font-light leading-relaxed">
+                Nous mettons un point d'honneur à offrir des prestations de haute qualité, des prix abordables et un accueil chaleureux. Que vous veniez pour des locks soignées, des tresses tendances ou des soins profonds, notre équipe veille à vous offrir un moment de détente et de mise en valeur inoubliable.
+              </p>
+
+              <!-- Feature Pills -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#FDFBF7] border border-[#F4EFE6]">
+                  <div class="w-8 h-8 rounded-full bg-[#E8C7C8]/40 flex items-center justify-center text-[#D48385] shrink-0 mt-0.5">
+                    <i data-lucide="check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-sm text-[#2A2624]">Prestations sur mesure</h3>
+                    <p class="text-xs text-[#2A2624]/60 mt-0.5">Adaptées à toutes vos envies capillaires.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#FDFBF7] border border-[#F4EFE6]">
+                  <div class="w-8 h-8 rounded-full bg-[#E8C7C8]/40 flex items-center justify-center text-[#D48385] shrink-0 mt-0.5">
+                    <i data-lucide="heart" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-sm text-[#2A2624]">Accueil chaleureux</h3>
+                    <p class="text-xs text-[#2A2624]/60 mt-0.5">Un cadre convivial et relaxant.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#FDFBF7] border border-[#F4EFE6]">
+                  <div class="w-8 h-8 rounded-full bg-[#E8C7C8]/40 flex items-center justify-center text-[#D48385] shrink-0 mt-0.5">
+                    <i data-lucide="tag" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-sm text-[#2A2624]">Prix abordables</h3>
+                    <p class="text-xs text-[#2A2624]/60 mt-0.5">L'excellence accessible à toutes.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#FDFBF7] border border-[#F4EFE6]">
+                  <div class="w-8 h-8 rounded-full bg-[#E8C7C8]/40 flex items-center justify-center text-[#D48385] shrink-0 mt-0.5">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-sm text-[#2A2624]">Produits de qualité</h3>
+                    <p class="text-xs text-[#2A2624]/60 mt-0.5">Respectueux et nourrissants.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Services Section -->
+      <section id="services" class="py-24 bg-[#F4EFE6]/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <div class="inline-flex items-center gap-2 bg-[#F4EFE6] px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880]">
+              <span>Expertise & Soins</span>
+            </div>
+            <h2 class="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2A2624]">
+              Nos Prestations & Services
+            </h2>
+            <p class="text-base sm:text-lg text-[#2A2624]/70 font-light">
+              Découvrez notre gamme complète de services de coiffure et de beauté, conçus pour sublimer votre style unique.
+            </p>
+          </div>
+
+          <!-- Services Grid (9 Cards) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Service 1 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="scissors" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Locks & Dreadlocks</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Entretien minutieux, départ de locks, restauration et vanilles pour un style authentique et soigné.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Spécialité salon</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="sparkle" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Tresses & Mèches</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Box braids, knotless braids, nagchita, nattes collées et coiffures protectrices impeccables.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Tendance</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="palette" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Coloration & Dégradé</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Teintures vibrantes, balayages lumineux et dégradés parfaits pour illuminer votre visage.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Éclat & Couleur</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="wind" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Brushing & Lissage</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Brushing souple et durable, lissage brésilien et tanin pour des cheveux soyeux et disciplinés.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Douceur</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="droplet" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Traitements à la Kératine</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Soins profonds réparateurs pour redonner force, brillance et vitalité aux cheveux fragilisés.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Soin Intense</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="layers" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Extensions de Cheveux</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Pose professionnelle d'extensions, tissages de qualité et perruques sur mesure indétectables.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Volume & Longueur</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 7 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="refresh-cw" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Permanentes</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Boucles rebondies, définies et pleines de ressort pour un look sophistiqué et plein de vie.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Style & Boucles</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 8 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="smile" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Maquillage</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Mise en beauté professionnelle pour mariages, soirées, séances photo ou événements spéciaux.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Mise en Beauté</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+            <!-- Service 9 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-all border border-[#F4EFE6] group flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F8EBEB] flex items-center justify-center text-[#D48385] mb-6 group-hover:scale-110 transition-transform">
+                  <i data-lucide="sun" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-[#2A2624] mb-3">Shampoings & Soins</h3>
+                <p class="text-sm text-[#2A2624]/70 font-light leading-relaxed">
+                  Massages capillaires relaxants, bains de vapeur et masques nourrissants pour un cuir chevelu sain.
+                </p>
+              </div>
+              <div class="pt-6 mt-6 border-t border-[#F4EFE6] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A880]">Détente</span>
+                <a href="#contact" class="text-xs font-bold text-[#D48385] hover:underline flex items-center gap-1">Réserver <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Gallery Section -->
+      <section id="gallery" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <div class="inline-flex items-center gap-2 bg-[#F4EFE6] px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880]">
+              <span>Inspirations</span>
+            </div>
+            <h2 class="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2A2624]">
+              Galerie de Réalisations
+            </h2>
+            <p class="text-base sm:text-lg text-[#2A2624]/70 font-light">
+              Un aperçu de notre savoir-faire à travers nos créations de locks, tresses et coiffures élégantes.
+            </p>
+          </div>
+
+          <!-- Gallery Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/capilaire.jpg" alt="Locks artistiques" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Locks & Style</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Entretien & Vanilles Locks</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/meche1.jpg" alt="Tresses élégantes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Tresses Tendance</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Knotless Braids raffinées</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/meche3.jpg" alt="Coiffure naturelle" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Soins & Beauté</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Brushing & Brillance</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/meche4.jpg" alt="Coloration cheveux" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Coloration</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Reflets & Éclat</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/produit1.jpg" alt="Salon coiffure abidjan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Ambiance salon</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Cadre chaleureux à Angré</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#F4EFE6] shadow-sm">
+              <img src="bellabelle/produit2.jpg" alt="Mise en beauté" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                <div>
+                  <span class="text-xs font-medium text-[#C5A880] uppercase tracking-wider">Prestation pro</span>
+                  <p class="text-white font-playfair text-lg font-semibold">Soins & Kératine</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. Customer Reviews Section -->
+      <section id="reviews" class="py-24 bg-[#F4EFE6]/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <div class="inline-flex items-center gap-2 bg-[#F4EFE6] px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880]">
+              <span>Témoignages</span>
+            </div>
+            <h2 class="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2A2624]">
+              Avis de nos Clientes
+            </h2>
+            <p class="text-base sm:text-lg text-[#2A2624]/70 font-light">
+              La satisfaction de nos clientes est notre plus belle récompense.
+            </p>
+          </div>
+
+          <!-- 3 Review Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Review 1 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-[#F4EFE6] flex flex-col justify-between">
+              <div>
+                <!-- Stars -->
+                <div class="flex items-center gap-1 text-[#C5A880] mb-6">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-sm text-[#2A2624]/80 font-light leading-relaxed italic mb-6">
+                  "Variétés complètes, prix abordables et service rapide et efficace. Je recommande !"
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-6 border-t border-[#F4EFE6]">
+                <div class="w-10 h-10 rounded-full bg-[#E8C7C8] text-[#D48385] font-playfair font-bold flex items-center justify-center">
+                  AK
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#2A2624]">Awa K.</h4>
+                  <p class="text-xs text-[#2A2624]/60">Cliente fidèle</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-[#F4EFE6] flex flex-col justify-between">
+              <div>
+                <!-- Stars -->
+                <div class="flex items-center gap-1 text-[#C5A880] mb-6">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-sm text-[#2A2624]/80 font-light leading-relaxed italic mb-6">
+                  "La dame est très gentille et répond patiemment à toutes mes questions. Très bon service."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-6 border-t border-[#F4EFE6]">
+                <div class="w-10 h-10 rounded-full bg-[#E8C7C8] text-[#D48385] font-playfair font-bold flex items-center justify-center">
+                  MT
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#2A2624]">Mariam T.</h4>
+                  <p class="text-xs text-[#2A2624]/60">Cliente Abidjan</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-[#F4EFE6] flex flex-col justify-between">
+              <div>
+                <!-- Stars -->
+                <div class="flex items-center gap-1 text-[#C5A880] mb-6">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-sm text-[#2A2624]/80 font-light leading-relaxed italic mb-6">
+                  "Un excellent salon pour les locks. Le résultat est toujours au top."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-6 border-t border-[#F4EFE6]">
+                <div class="w-10 h-10 rounded-full bg-[#E8C7C8] text-[#D48385] font-playfair font-bold flex items-center justify-center">
+                  FD
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#2A2624]">Fatou D.</h4>
+                  <p class="text-xs text-[#2A2624]/60">Spécialiste Locks</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 7. Booking / Contact Section -->
+      <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="bg-gradient-to-br from-[#F4EFE6] to-[#FDFBF7] rounded-3xl p-8 sm:p-12 lg:p-16 border border-[#F4EFE6] shadow-xl relative overflow-hidden">
+            <!-- Decorative Accent -->
+            <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-[#E8C7C8]/30 blur-2xl pointer-events-none"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              
+              <!-- Info Column -->
+              <div class="lg:col-span-6 space-y-6">
+                <div class="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-[#C5A880] shadow-sm">
+                  <span>Réservation & Contact</span>
+                </div>
+
+                <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-[#2A2624]">
+                  Prenez rendez-vous
+                </h2>
+
+                <p class="text-base text-[#2A2624]/80 font-light leading-relaxed">
+                  Envie de sublimer votre chevelure ? Contactez-nous directement sur WhatsApp ou rendez-nous visite au salon à Angré.
+                </p>
+
+                <div class="space-y-4 pt-2">
+                  <div class="flex items-start gap-4 bg-white p-4 rounded-2xl shadow-sm border border-[#F4EFE6]">
+                    <div class="w-10 h-10 rounded-full bg-[#F8EBEB] text-[#D48385] flex items-center justify-center shrink-0">
+                      <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-sm text-[#2A2624]">Adresse</h3>
+                      <p class="text-xs sm:text-sm text-[#2A2624]/70 mt-0.5">Angré, en face du stade d'Angré, Abidjan</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-4 bg-white p-4 rounded-2xl shadow-sm border border-[#F4EFE6]">
+                    <div class="w-10 h-10 rounded-full bg-[#F8EBEB] text-[#D48385] flex items-center justify-center shrink-0">
+                      <i data-lucide="clock" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-sm text-[#2A2624]">Horaires d'ouverture</h3>
+                      <p class="text-xs sm:text-sm text-[#2A2624]/70 mt-0.5">Lundi : 11h–19h</p>
+                      <p class="text-xs sm:text-sm text-[#2A2624]/70">Mardi–Samedi : 9h–19h</p>
+                      <p class="text-xs sm:text-sm text-[#D48385] font-medium">Dimanche : Fermé</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Interactive WhatsApp Quick Booking Widget -->
+              <div class="lg:col-span-6 bg-white p-8 rounded-2xl shadow-md border border-[#F4EFE6] space-y-6">
+                <h3 class="font-playfair text-2xl font-bold text-[#2A2624]">Réservation Rapide WhatsApp</h3>
+                <p class="text-xs text-[#2A2624]/70">Sélectionnez votre prestation et envoyez votre demande en un clic.</p>
+
+                <div class="space-y-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-[#2A2624] uppercase tracking-wider mb-2">Votre Nom</label>
+                    <input type="text" id="client-name" placeholder="Ex: Awa Kouassi" class="w-full px-4 py-3 rounded-xl border border-[#F4EFE6] bg-[#FDFBF7] text-sm text-[#2A2624] focus:outline-none focus:border-[#D48385]" />
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-semibold text-[#2A2624] uppercase tracking-wider mb-2">Prestation souhaitée</label>
+                    <select id="client-service" class="w-full px-4 py-3 rounded-xl border border-[#F4EFE6] bg-[#FDFBF7] text-sm text-[#2A2624] focus:outline-none focus:border-[#D48385]">
+                      <option value="Locks & Dreadlocks">Locks & Dreadlocks</option>
+                      <option value="Tresses & Mèches">Tresses & Mèches</option>
+                      <option value="Coloration & Dégradé">Coloration & Dégradé</option>
+                      <option value="Brushing & Lissage">Brushing & Lissage</option>
+                      <option value="Traitements à la kératine">Traitements à la kératine</option>
+                      <option value="Extensions de cheveux">Extensions de cheveux</option>
+                      <option value="Permanentes">Permanentes</option>
+                      <option value="Maquillage">Maquillage</option>
+                      <option value="Shampoings & Soins">Shampoings & Soins</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-semibold text-[#2A2624] uppercase tracking-wider mb-2">Date souhaitée</label>
+                    <input type="date" id="client-date" class="w-full px-4 py-3 rounded-xl border border-[#F4EFE6] bg-[#FDFBF7] text-sm text-[#2A2624] focus:outline-none focus:border-[#D48385]" />
+                  </div>
+
+                  <button id="whatsapp-book-btn" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white py-3.5 rounded-xl font-medium text-sm transition-all shadow-md flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Réserver sur WhatsApp
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="bg-[#2A2624] text-[#FDFBF7] py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/10">
+          
+          <div class="md:col-span-5 space-y-4">
+            <h3 class="font-playfair text-2xl font-bold tracking-tight">
+              Bella Belle <span class="text-[#D48385] italic font-normal">Coiffure</span>
+            </h3>
+            <p class="text-sm text-white/70 font-light max-w-sm leading-relaxed">
+              Votre salon de coiffure et de beauté de référence à Angré, Abidjan. L'art de sublimer vos cheveux avec professionnalisme et élégance.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-4">
+            <h4 class="font-playfair text-lg font-semibold text-[#C5A880]">Liens Rapides</h4>
+            <ul class="space-y-2 text-sm text-white/70">
+              <li><a href="#home" class="hover:text-[#D48385] transition-colors">Accueil</a></li>
+              <li><a href="#about" class="hover:text-[#D48385] transition-colors">À propos</a></li>
+              <li><a href="#services" class="hover:text-[#D48385] transition-colors">Services</a></li>
+              <li><a href="#gallery" class="hover:text-[#D48385] transition-colors">Galerie</a></li>
+              <li><a href="#contact" class="hover:text-[#D48385] transition-colors">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-4">
+            <h4 class="font-playfair text-lg font-semibold text-[#C5A880]">Suivez-nous</h4>
+            <p class="text-sm text-white/70">Retrouvez nos actualités et réalisations sur nos réseaux sociaux.</p>
+            <div class="flex items-center gap-4 pt-2">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#D48385] transition-colors flex items-center justify-center text-white" aria-label="Instagram">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#D48385] transition-colors flex items-center justify-center text-white" aria-label="Facebook">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="https://wa.me/2250576220000" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#25D366] transition-colors flex items-center justify-center text-white" aria-label="WhatsApp">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/50">
+          <p>Bella Belle Coiffure — Angré, Abidjan</p>
+          <p class="mt-4 sm:mt-0">&copy; 2024 Bella Belle Coiffure. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons & Interactive JS -->
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // Navbar Scroll Shadow Effect
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+          navbar.classList.add('shadow-md', 'bg-[#FDFBF7]');
+        } else {
+          navbar.classList.remove('shadow-md');
+        }
+      });
+
+      // WhatsApp Dynamic Booking Form Handler
+      const whatsappBookBtn = document.getElementById('whatsapp-book-btn');
+      whatsappBookBtn.addEventListener('click', () => {
+        const nameInput = document.getElementById('client-name').value.trim();
+        const serviceSelect = document.getElementById('client-service').value;
+        const dateInput = document.getElementById('client-date').value;
+
+        let message = "Bonjour Bella Belle Coiffure, je souhaite prendre un rendez-vous.";
+        if (nameInput) {
+          message = `Bonjour Bella Belle Coiffure, je m'appelle ${nameInput} et je souhaite réserver pour la prestation : ${serviceSelect}.`;
+        } else {
+          message = `Bonjour Bella Belle Coiffure, je souhaite réserver pour la prestation : ${serviceSelect}.`;
+        }
+
+        if (dateInput) {
+          message += ` Date souhaitée : ${dateInput}.`;
+        }
+
+        const encodedMessage = encodeURIComponent(message);
+        const whatsappUrl = `https://wa.me/2250576220000?text=${encodedMessage}`;
+        window.open(whatsappUrl, '_blank');
+      });
+    </script>
+  </body>
+</html>
